@@ -48,6 +48,7 @@ https://fredfreddo.github.io/2026/03/12/Snooker-ELO-Inspired-Scores-and-Dashboar
 https://fredfreddo.github.io/2026/09/04/Songs-for-Leaving-a-City/
 https://fredfreddo.github.io/2026/09/20/About-this-Blog/
 https://fredfreddo.github.io/2026/12/26/Fred-Weasley/
+https://fredfreddo.github.io/2026/12/27/2026-Books/
 https://fredfreddo.github.io/Quarto_test/
 https://fredfreddo.github.io/Quarto_test/quarto_test.html
 https://fredfreddo.github.io/about/
@@ -87,14 +88,15 @@ https://fredfreddo.github.io/archives/page/2/
 https://fredfreddo.github.io/archives/page/3/
 https://fredfreddo.github.io/archives/page/4/
 https://fredfreddo.github.io/archives/page/5/
+https://fredfreddo.github.io/archives/page/6/
 https://fredfreddo.github.io/blog/
 https://fredfreddo.github.io/blog/page/2/
 https://fredfreddo.github.io/blog/page/3/
 https://fredfreddo.github.io/blog/page/4/
 https://fredfreddo.github.io/blog/page/5/
+https://fredfreddo.github.io/blog/page/6/
 https://fredfreddo.github.io/categories/Books/
 https://fredfreddo.github.io/categories/Bridge/
-https://fredfreddo.github.io/categories/Movies-and-TV/Books/
 https://fredfreddo.github.io/categories/Movies-and-TV/
 https://fredfreddo.github.io/categories/Music-and-Society/
 https://fredfreddo.github.io/categories/Music-and-Society/page/2/
